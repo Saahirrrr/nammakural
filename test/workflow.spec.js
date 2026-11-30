@@ -100,3 +100,23 @@ test('speech event handling preserves original recognition and supports spoken c
   expect(report.description).toBe('There is a dangerous pothole.');
   expect(report.source).toBe('voice');
 });
+
+test('speech service network errors provide retry guidance and leave text reporting available', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.SpeechRecognition = class {
+      start() {
+        queueMicrotask(() => {
+          this.onerror({ error: 'network' });
+          this.onend();
+        });
+      }
+    };
+  });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Start microphone' }).click();
+  await expect(page.locator('#voice-status')).toContainText('open this address in Google Chrome');
+  await expect(page.getByRole('button', { name: 'Start microphone' })).toBeEnabled();
+  await page.getByLabel('Transcript or typed report').fill('There is garbage piling up.');
+  await page.getByRole('button', { name: 'Review report' }).click();
+  await expect(page.getByText('Where exactly is the issue?')).toBeVisible();
+});

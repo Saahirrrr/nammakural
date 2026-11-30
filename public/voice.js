@@ -33,7 +33,7 @@ export function listen(language, { onStatus, onText, onSpeak, onDone }) {
       'not-allowed': 'Microphone access was denied. Allow it in your browser or use text.',
       'service-not-allowed': 'The browser speech service is unavailable. You can use text.',
       'audio-capture': 'No microphone was detected. Check your device or use text.',
-      'network': 'The browser speech service could not connect. Try again or use text.',
+      'network': 'The browser speech service could not connect. If you’re in an embedded preview, open this address in Google Chrome and retry. You can also type your report.',
       'no-speech': 'No speech was detected. Try again or use text.',
       'language-not-supported': 'The service does not support this language here. You can use text.',
       'aborted': 'Recording cancelled.'
