@@ -23,6 +23,13 @@
 
 Use browser JavaScript and the Node HTTP and SQLite built-ins, with Playwright as a dev dependency. The Docker service binds to all container interfaces and Compose publishes to host loopback. Speech depends on browser permissions and services. Regional extraction uses written rules and a limited alias dictionary. Demo admin access is intentionally shared. Use fictional reports and public landmarks.
 
+## Final submission audit
+
+- Pulled the public `main` branch over HTTPS without credentials and matched it to the local commit. Docker and runtime files remain identical to the verified keyless build and persistence test.
+- The frozen pitch PDF is 352,179 bytes, with eight selectable-text pages. It covers the problem and solution, target users and potential reach, technical dependencies, costs, fallbacks, and the launch and growth plan.
+- The participant reported that the final live recording was uploaded as Unlisted. Signed-out playback, duration and contents await the watch URL.
+- Hosting review found that Vercel Functions offer temporary scratch storage and Render Free has no persistent disk. Railway Free could support the container with an eligible account, a writable volume and sufficient credit. No public deployment is verified. The official form accepts a blank live URL.
+
 ## Submission
 
 The source was published with approval and verified public on the `main` branch. [GitHub repository](https://github.com/Saahirrrr/nammakural) Follow `docs/DEMO.md` for the genuine live voice take. YouTube upload and competition submission each require explicit approval. The official Round 2 form confirms that a live URL is optional.
