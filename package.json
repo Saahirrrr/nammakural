@@ -1,0 +1,20 @@
+{
+  "name": "nammakural",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build": "node --run check",
+    "check": "node --check src/server.js && node --check src/store.js && node --check public/domain.js && node --check public/app.js && node --check public/voice.js",
+    "test": "node --test test/*.test.js",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}
