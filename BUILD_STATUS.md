@@ -27,7 +27,7 @@ Use browser JavaScript and the Node HTTP and SQLite built-ins, with Playwright a
 
 - Pulled the public `main` branch over HTTPS without credentials and matched it to the local commit. Docker and runtime files remain identical to the verified keyless build and persistence test.
 - The frozen pitch PDF is 352,179 bytes, with eight selectable-text pages. It covers the problem and solution, target users and potential reach, technical dependencies, costs, fallbacks, and the launch and growth plan.
-- The participant reported that the final live recording was uploaded as Unlisted. Signed-out playback, duration and contents await the watch URL.
+- The participant uploaded the final demo as Unlisted. Signed-out YouTube playback passed at 179.341 seconds. The footage shows live microphone input, a saved complaint reference and linked Civic Pulse reports. The watch URL is in the local submission package.
 - Hosting review found that Vercel Functions offer temporary scratch storage and Render Free has no persistent disk. Railway Free could support the container with an eligible account, a writable volume and sufficient credit. No public deployment is verified. The official form accepts a blank live URL.
 
 ## Submission
