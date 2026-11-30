@@ -10,7 +10,7 @@
 - [x] Audit Git history for credentials and private files. Public source publication approved by participant.
 - [x] Public GitHub repository verified on the `main` branch. [Saahirrrr/nammakural](https://github.com/Saahirrrr/nammakural)
 - [x] Participant reports recording the final take and uploading it to YouTube as Unlisted.
-- [x] Verified signed-out playback, 179.341-second runtime, live microphone input and the saved complaint reference. The watch URL is in the local submission package.
+- [x] Verified signed-out playback of the updated link, 2:59 runtime as displayed by YouTube, live microphone input and the saved complaint reference. The watch URL is in the local submission package.
 - [x] Confirmed the Round 2 form labels the live URL optional. Leave it blank if unavailable. The deadline is 30 November 2026 at 11:59 p.m. IST. [Official Round 2 dashboard](https://hackos.scaler.com/wispr/dashboard.html)
 - [x] Confirmed the State field with the participant. The value is in the local submission package.
 - [ ] Get explicit approval for the single submission using the verified video URL and final pitch PDF.
