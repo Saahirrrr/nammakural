@@ -11,5 +11,5 @@
 - [x] Public GitHub repository verified on the `main` branch. [Saahirrrr/nammakural](https://github.com/Saahirrrr/nammakural)
 - [ ] Record a genuine live voice take in three minutes or less using the demo runbook. Check sound, transcript visibility and corrections.
 - [ ] Upload the final recording with explicit approval and verify its access signed out.
-- [ ] Confirm the authenticated Round 2 submission fields and deadline. The supplied brief marks the live link optional, but the [public organizer dashboard](https://hackos.scaler.com/wispr/dashboard.html) lists a live link through 2 Dec. Resolve this before submission. Attempt deployment only after mandatory artifacts are ready.
+- [x] Confirmed the Round 2 form labels the live URL optional. Leave it blank if unavailable. The deadline is 30 November 2026 at 11:59 p.m. IST. [Official Round 2 dashboard](https://hackos.scaler.com/wispr/dashboard.html)
 - [ ] Verify repository, video and pitch PDF links, then get explicit approval for the single submission.
