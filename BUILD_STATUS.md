@@ -25,4 +25,4 @@ Use browser JavaScript and the Node HTTP and SQLite built-ins, with Playwright a
 
 ## Submission
 
-GitHub source publication was approved. Follow `docs/DEMO.md` for the genuine live voice take. YouTube upload and competition submission each require explicit approval. The public organizer dashboard lists a live link, while the supplied brief treats it as optional. Confirm the participant submission form before relying on optional status.
+The source was published with approval and verified public on the `main` branch. [GitHub repository](https://github.com/Saahirrrr/nammakural) Follow `docs/DEMO.md` for the genuine live voice take. YouTube upload and competition submission each require explicit approval. The public organizer dashboard lists a live link, while the supplied brief treats it as optional. Confirm the participant submission form before relying on optional status.
