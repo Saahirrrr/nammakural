@@ -27,7 +27,8 @@ test('Tamil and Hindi reports link, resolve, and reopen as a potential recurrenc
   await page.getByRole('link', { name: /Civic Pulse/ }).click();
   await expect(page.locator('.linked-reports article')).toHaveCount(2);
   const issueId = await page.locator('.issue-detail .mono').first().innerText();
-  await expect(page.locator('.match').last()).toContainText('96/100');
+  await expect(page.locator('.match').last()).toContainText('Match score 96/100');
+  await expect(page.locator('.match').last()).toContainText('Same specific landmark');
   await page.getByLabel('Status', { exact: true }).selectOption('Assigned');
   await page.getByRole('button', { name: 'Save issue update' }).click();
   await expect(page.locator('.issue-detail .detail-head')).toContainText('Assigned');
@@ -48,6 +49,10 @@ test('Tamil and Hindi reports link, resolve, and reopen as a potential recurrenc
   await confirm(page);
   await page.goto('/#pulse/' + issueId);
   await expect(page.locator('.issue-detail .detail-head')).toContainText('Recurrence Reported');
+  await expect(page.getByText('Why this was flagged')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'View the triggering report' })).toBeVisible();
+  await page.setViewportSize({ width: 375, height: 812 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
   await expect(page.locator('.linked-reports article')).toHaveCount(3);
   await expect(page.locator('.issue-detail .timeline')).toContainText('Pothole filled in the prototype.');
   await expect(page.locator('.metrics > div').last()).toContainText('1');

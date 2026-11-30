@@ -131,6 +131,7 @@ summary { color: var(--green-dark); cursor: pointer; font-size: .94rem; }
 .queue-meta { text-align: right; }
 .issue-facts { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin: 1rem 0; }
 .issue-facts > div { display: grid; gap: .25rem; }
+.recurrence-notice { background: #fff4dc; border-inline-start: .25rem solid #a85f10; }
 .priority-reasons { padding: .5rem .7rem; border-radius: 6px; font-size: .91rem; }
 #issue-action { border-block: 1px solid var(--line); padding: 0 0 .8rem; }
 #note-field { margin-block: .65rem; }
@@ -152,5 +153,5 @@ summary { color: var(--green-dark); cursor: pointer; font-size: .94rem; }
   .panel-top { align-items: start; }
   .panel-top label { display: grid; gap: 0; }
   .fields, .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #review-form .fields { grid-template-columns: 1fr; }
+  #review-form .fields, #issue-action .fields { grid-template-columns: 1fr; }
 }

@@ -14,11 +14,10 @@
 
 ## Verification
 
-- Native keyless startup from a fresh local Git clone and production syntax checks passed on Node 22.23.1. Nine unit and integration tests passed. A clean temporary checkout installed from the lockfile.
-- Three Chrome Playwright tests passed. They covered the Tamil/Hindi sample lifecycle through resolution and recurrence, typed clarification at 375 px, and speech event handling with simulated recognition. A separate Chrome walkthrough also verified the linked reports and resolution history.
-- Docker Compose configuration validated on Linux ARM64. Local disk pressure made the disposable VM's filesystem read-only during a clean build, leaving corrupt files on restart. Clean Docker service startup and Docker volume persistence need verification on a working Docker host. SQLite reopen and retention passed in native integration tests.
-- Chrome exposed its recognition API. With prerecorded test audio on a synthetic microphone, headless Chrome entered listening state and returned no transcript after stopping, with the text fallback offered. The physical microphone attempt in the embedded Codex preview returned a speech-service network error. Live transcription in standalone Chrome remains unverified.
-- All eight PDF pages rendered and had extractable text. The 2:44 narrated backup captures the running app with labelled samples.
+- Production build and clean lockfile install passed on Node 22.23.1. All 13 automated tests passed: nine unit/integration and four Chrome Playwright. Browser coverage includes mobile at 375 px, explicit confirmation, cross-language sample matching, recurrence, simulated speech and speech-service failure.
+- Docker Engine 29.9.3 and Compose 5.7.2 ran in a disposable Alpine ARM64 VM on the Mac. A clean build and healthy startup passed with no `.env` or API keys. Mac loopback on port 3000 reached the container through an IPv6 SSH forward. After container restart, a fictional test complaint, its issue association, department assignment, resolution note and timeline were still present.
+- Standalone Chrome captured genuine English speech and displayed missing-location clarification. The participant reported that spoken location filled and that the English report saved. The agent observed an empty location after the subsequent retry and has no saved reference for that voice test. The participant reported recognisable Tamil and Hindi results with the correct dropdown selections. The agent observed genuine Hindi text in the Hindi review, with a misrecognised word that needed correction. No Tamil transcript was independently observed. The embedded browser previously returned a speech-service connection error.
+- The revised eight-page pitch PDF rendered and contained selectable text. The 2:44 narrated backup shows the running app with labelled samples.
 
 ## Decisions and limitations
 
@@ -26,4 +25,4 @@ Use browser JavaScript and the Node HTTP and SQLite built-ins, with Playwright a
 
 ## Submission
 
-Keep GitHub local per the user's instruction. Verify Docker and physical microphone capture, then follow `docs/DEMO.md` for the live take. YouTube upload and competition submission require explicit approval.
+GitHub source publication was approved. Follow `docs/DEMO.md` for the genuine live voice take. YouTube upload and competition submission each require explicit approval. The public organizer dashboard lists a live link, while the supplied brief treats it as optional. Confirm the participant submission form before relying on optional status.

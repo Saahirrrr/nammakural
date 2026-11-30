@@ -385,8 +385,13 @@ function renderPulse({ totals, issues }, selected) {
 }
 
 function issueDetails(issue) {
+  const recurrence = issue.status === 'Recurrence Reported'
+    && issue.timeline.findLast(event => event.kind === 'Potential recurrence');
   return `<div class="detail-head"><div><p class="mono">${escape(issue.id)}</p><h2>${escape(issue.category)}</h2></div>${statusChip(issue.status)}</div>
     <p class="location">${escape(issue.location)} ${issue.fictional ? '<span class="chip">Fictional demo</span>' : ''}</p>
+    ${recurrence ? `<p class="notice recurrence-notice"><strong>Why this was flagged</strong><br>
+      A new report matched this issue after it was marked Resolved. Review the new report and the earlier resolution in the timeline.
+      ${recurrence.report_id ? `<a href="#track/${escape(recurrence.report_id)}">View the triggering report</a>.` : ''}</p>` : ''}
     <div class="issue-facts">
       <div><span>Department</span><b>${escape(issue.department || 'Unassigned')}</b></div>
       <div><span>Languages</span><b>${issue.languages.map(language => escape(languages[language])).join(' · ')}</b></div>
@@ -410,7 +415,7 @@ function issueDetails(issue) {
       <p lang="${escape(report.language)}">${escape(report.transcript)}</p>
       ${report.description !== report.transcript ? `<p class="muted">Confirmed description · ${escape(report.description)}</p>` : ''}
       <p class="muted">${escape(report.location)} · ${escape(report.duration || 'No duration')} · ${escape(report.severity)}</p>
-      <p class="match">${report.score ? escape(report.score) + '/100 · ' : ''}${escape(report.rationale)}</p></article>`).join('')}</div>
+      <p class="match">${report.score ? '<strong>Match score ' + escape(report.score) + '/100</strong> · ' : ''}${escape(report.rationale)}</p></article>`).join('')}</div>
     <h3>Issue timeline</h3>${timeline(issue.timeline)}`;
 }
 
